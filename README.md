@@ -6,7 +6,7 @@
 
 | Skill | 你會做出什麼 | 難度 | 連結 |
 |---|---|---|---|
-| **realtime-vote** | 掃 QR 即時投票系統（Firebase Realtime Database + Hosting，投影幕即時看結果） | 入門 | [skills/realtime-vote](skills/realtime-vote/SKILL.md) 
+| **realtime-vote** | 掃 QR 即時投票系統（Firebase Realtime Database + Hosting，投影幕即時看結果） | 入門 | [skills/realtime-vote](skills/realtime-vote/SKILL.md) |
 
 ## License
 
